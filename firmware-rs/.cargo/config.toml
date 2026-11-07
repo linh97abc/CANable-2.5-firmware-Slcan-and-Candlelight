@@ -1,0 +1,10 @@
+# The target must be passed on the command line, because it depends on the processor:
+#   STM32G431 / STM32G473: --target thumbv7em-none-eabihf
+#   STM32G0B1:             --target thumbv6m-none-eabi
+# Use the script build.sh, which knows all the valid combinations.
+
+[target.'cfg(all(target_arch = "arm", target_os = "none"))']
+rustflags = [
+  "-C", "link-arg=--nmagic",
+  "-C", "link-arg=-Tlink.x",
+]

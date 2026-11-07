@@ -1,0 +1,8 @@
+[package]
+name = "canable-core"
+version = "2.5.0"
+edition = "2021"
+license = "MIT"
+description = "Hardware independent logic of the CANable 2.5 firmware (Slcan parser, Candlelight wire format, error tracker, FIFOs)"
+
+[dependencies]
